@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **Revamping My Portfolio**
 
-- 🌱 I’m currently learning **AWS Services & GraghQL**
+- 🌱 I’m currently learning **AWS Services & GraphQL**
 
 - 📫 How to reach me **a.shiberim@yahoo.com**
 
